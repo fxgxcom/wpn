@@ -60,8 +60,8 @@
         <span class="en">Effective: <strong>December 7, 2026</strong></span>
       </li>
       <li>
-        <span class="fa">نسخهٔ برنامه: <strong>1.11.8</strong></span>
-        <span class="en">App version: <strong>1.11.8</strong></span>
+        <span class="fa">نسخهٔ برنامه: <strong>1.12.0</strong></span>
+        <span class="en">App version: <strong>1.12.0</strong></span>
       </li>
       <li>
         <span class="fa">زبان: <strong>فارسی و انگلیسی</strong></span>
@@ -71,23 +71,6 @@
   </section>
 
   <div class="layout">
-
-    <aside class="toc" aria-label="Contents">
-      <h2><span class="fa">فهرست</span><span class="en">Contents</span></h2>
-      <ol>
-        <li><a href="#s1"><span class="fa">اطلاعاتی که در خود VPN پردازش می‌شود</span><span class="en">Information processed by the VPN</span></a></li>
-        <li><a href="#s2"><span class="fa">ارائه‌دهندگان اتصال و مدت نگه‌داری</span><span class="en">Connection providers and retention</span></a></li>
-        <li><a href="#s3"><span class="fa">بررسی IP، کشور و اتصال</span><span class="en">IP, country and connectivity checks</span></a></li>
-        <li><a href="#s4"><span class="fa">تنظیمات محلی و عیب‌یابی</span><span class="en">Local settings and diagnostics</span></a></li>
-        <li><a href="#s5"><span class="fa">تبلیغات و کیت‌های شخص ثالث</span><span class="en">Advertising and third-party SDKs</span></a></li>
-        <li><a href="#s6"><span class="fa">دسترسی‌های اندروید</span><span class="en">Android permissions</span></a></li>
-        <li><a href="#s7"><span class="fa">انتخاب‌های شما و امنیت</span><span class="en">Your choices and security</span></a></li>
-        <li><a href="#s8"><span class="fa">حریم خصوصی کودکان</span><span class="en">Children’s privacy</span></a></li>
-        <li><a href="#s9"><span class="fa">تغییرات این سیاست</span><span class="en">Changes to this policy</span></a></li>
-        <li><a href="#s10"><span class="fa">سپاسگزاری</span><span class="en">Acknowledgements</span></a></li>
-        <li><a href="#s11"><span class="fa">تماس با ما</span><span class="en">Contact us</span></a></li>
-      </ol>
-    </aside>
 
     <article class="doc">
 
@@ -364,7 +347,6 @@
     var root = document.documentElement;
     var toggle = document.getElementById('langToggle');
     var docs = document.querySelectorAll('article.doc');
-    var tocLinks = document.querySelectorAll('.toc a');
     var year = document.getElementById('year');
 
     function apply(lang) {
@@ -374,9 +356,6 @@
       docs.forEach(function (doc) {
         var isEn = doc.getAttribute('lang') === 'en';
         doc.hidden = isEn !== en;
-      });
-      tocLinks.forEach(function (link, index) {
-        link.setAttribute('href', (en ? '#e' : '#s') + (index + 1));
       });
       toggle.setAttribute('aria-label', en ? 'نمایش نسخهٔ فارسی' : 'Show English version');
     }
