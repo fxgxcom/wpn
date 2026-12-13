@@ -23,16 +23,10 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: Vazirmatn, "Segoe UI", Tahoma, system-ui, -apple-system, sans-serif;
-  font-size: 15px;
-  line-height: 1.9;
-  -webkit-font-smoothing: antialiased;
-}
-
-html[lang="en"] body {
   font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
-  line-height: 1.68;
   font-size: 15.5px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
 }
 
 a { color: var(--yellow); text-decoration: none; }
@@ -106,22 +100,6 @@ img { max-width: 100%; display: block; }
 }
 .nav a:hover { color: var(--text); background: #161618; text-decoration: none; }
 .nav a[aria-current="page"] { color: #060608; background: var(--yellow); }
-
-.lang-toggle {
-  border: 1px solid var(--line-strong);
-  background: var(--card);
-  color: var(--text);
-  font: inherit;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  padding: 8px 13px;
-  border-radius: 999px;
-  cursor: pointer;
-  line-height: 1;
-  transition: border-color 0.15s ease, background 0.15s ease;
-}
-.lang-toggle:hover { border-color: var(--yellow); background: #16160f; }
 
 /* ---------- hero ---------- */
 .hero { padding: 46px 0 10px; }
@@ -285,12 +263,8 @@ img { max-width: 100%; display: block; }
 }
 .online strong { color: var(--yellow); }
 
-/* ---------- language visibility ---------- */
-html[lang="fa"] .en { display: none !important; }
-html[lang="en"] .fa { display: none !important; }
-
 @media print {
-  .site-header, .lang-toggle, .online { display: none; }
+  .site-header, .online { display: none; }
   body { background: #fff; color: #000; }
   .sec { border-color: #ddd; background: #fff; break-inside: avoid; }
   .sec p, .sec li { color: #222; }
